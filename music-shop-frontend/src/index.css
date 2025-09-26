@@ -1,0 +1,8 @@
+/* Reset e base */
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body { margin: 0; background: #ffffff; }
+
+/* App container */
+.App { display: flex; min-height: 100%; flex-direction: column; }
+main { flex: 1; }

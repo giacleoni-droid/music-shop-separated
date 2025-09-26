@@ -1,0 +1,26 @@
+{
+  "name": "music-shop-separated",
+  "version": "1.0.0",
+  "description": "E-commerce di strumenti musicali separato in Frontend React + Backend Node.js",
+  "scripts": {
+    "start": "./start.sh",
+    "start:backend": "cd music-shop-backend && npm run dev",
+    "start:frontend": "cd music-shop-frontend && npm start",
+    "install:all": "cd music-shop-backend && npm install && cd ../music-shop-frontend && npm install",
+    "build:frontend": "cd music-shop-frontend && npm run build",
+    "test:frontend": "cd music-shop-frontend && npm test"
+  },
+  "keywords": [
+    "music",
+    "shop",
+    "ecommerce",
+    "react",
+    "nodejs",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
